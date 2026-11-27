@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Udderless – Milk Without the Moo!</title>
+  <meta name="description" content="Discover delicious plant-based milk alternatives made for everyday moments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAVBAR ────────────────────────────────────────────── -->
+  <nav class="navbar" id="mainNavbar">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="#home" class="navbar__logo" aria-label="Udderless Home">
+          <span class="navbar__logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="40" height="40" rx="13" fill="#F7C8D0" fill-opacity="0.55"/>
+              <path d="M15 12L17 8H27L29 12V32C29 33.6569 27.6569 35 26 35H18C16.3431 35 15 33.6569 15 32V12Z" fill="#FFFFFF" stroke="#49332D" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M15 14H29" stroke="#49332D" stroke-width="1.8"/>
+              <path d="M18.5 8L19.5 14M25.5 8L24.5 14" stroke="#49332D" stroke-width="1.5"/>
+              <path d="M16 22.5C18.5 21 20.5 24 23 22.5C25.5 21 27 23 28 22.5V32C28 33.1 27.1 34 26 34H18C16.9 34 16 33.1 16 32V22.5Z" fill="#E94C91" fill-opacity="0.22"/>
+              <path d="M29 11C32.5 9.5 35.5 11.5 35 15C31.5 16 29.5 14 29 11Z" fill="#536B43"/>
+              <path d="M30.5 13.5C32 12.5 33 12 34 11.5" stroke="#FFF8ED" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="navbar__logo-words">
+            <span class="navbar__logo-text">Udderless</span>
+            <span class="navbar__logo-swoosh" aria-hidden="true"></span>
+            <span class="navbar__logo-tagline">Better Than the Udders.</span>
+          </span>
+        </a>
+
+        <div class="navbar__nav" id="navMenu">
+          <a href="#home" class="navbar__link" data-page="home">Home</a>
+          <a href="#shop" class="navbar__link" data-page="shop">Shop All</a>
+          <a href="#build-pack" class="navbar__link" data-page="build-pack">Build Your Pack</a>
+          <a href="#about" class="navbar__link" data-page="about">About Us</a>
+          <a href="#contact" class="navbar__link" data-page="contact">Contact</a>
+        </div>
+
+        <div class="navbar__actions">
+          <a href="#cart" class="cart-btn" aria-label="Shopping cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            Cart
+            <span class="cart-badge" aria-label="cart items">0</span>
+          </a>
+          <button class="navbar__hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PAGE 1: HOME
+  ═══════════════════════════════════════════════════════════ -->
+  <main id="page-home" class="page-view active">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__text animate-fadeup">
+            <span class="hero__eyebrow">🌱 100% Plant-Based</span>
+            <h1 class="hero__headline">Milk Without<br><span class="hero__highlight">the Moo!</span></h1>
+            <p class="hero__sub">Discover delicious plant-based milk alternatives made for everyday moments. Explore new flavours without compromising on taste or affordability.</p>
+            <div class="hero__actions">
+              <a href="#shop" class="btn btn-primary">Shop Now →</a>
+              <a href="#build-pack" class="btn btn-secondary">Build Your Pack 🎁</a>
+            </div>
+            <div class="hero__stats">
+              <div class="hero__stat"><span>11</span><small>Flavours</small></div>
+              <div class="hero__stat-sep"></div>
+              <div class="hero__stat"><span>₹55</span><small>Starting at</small></div>
+              <div class="hero__stat-sep"></div>
+              <div class="hero__stat"><span>🐄</span><small>Dairy‑Free</small></div>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__blob"></div>
+            <div class="hero__products animate-float">
+              <a href="#product?id=1" class="hero__bottle hero__bottle--1">
+                <div class="bottle-art" style="background:#D4E8C2;">
+                  <img data-hero-product="1" alt="Udderless Soy Milk" class="hero__bottle-img">
+                  <span>Soy Milk</span>
+                </div>
+              </a>
+              <a href="#product?id=8" class="hero__bottle hero__bottle--2">
+                <div class="bottle-art" style="background:#FFE0B2;">
+                  <img data-hero-product="8" alt="Udderless Mango Milk" class="hero__bottle-img">
+                  <span>Mango Milk</span>
+                </div>
+              </a>
+              <a href="#product?id=7" class="hero__bottle hero__bottle--3">
+                <div class="bottle-art" style="background:#FFD6D6;">
+                  <img data-hero-product="7" alt="Udderless Strawberry Milk" class="hero__bottle-img">
+                  <span>Strawberry</span>
+                </div>
+              </a>
+              <a href="#product?id=11" class="hero__bottle hero__bottle--4">
+                <div class="bottle-art" style="background:#D4EAD0;">
+                  <img data-hero-product="11" alt="Udderless Matcha Milk" class="hero__bottle-img">
+                  <span>Matcha</span>
+                </div>
+              </a>
+            </div>
+            <div class="hero__deco hero__deco--leaf">🍃</div>
+            <div class="hero__deco hero__deco--star">✨</div>
+            <div class="hero__deco hero__deco--drop">💧</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories-section">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Explore by Range</span>
+          <h2 class="section-title">Find Your Favourite</h2>
+          <p class="section-subtitle">Three delicious ranges to suit every mood and moment.</p>
+        </div>
+        <div class="categories-grid reveal">
+          <a href="#shop?cat=Classic" class="category-card category-card--classic">
+            <div class="category-card__emoji">🌾</div>
+            <h3>Classic</h3>
+            <p>Timeless plant-based staples — soy, oat, almond and more.</p>
+            <span class="category-card__count">5 Products</span>
+            <span class="category-card__arrow">→</span>
+          </a>
+          <a href="#shop?cat=Fruit" class="category-card category-card--fruit">
+            <div class="category-card__emoji">🍓</div>
+            <h3>Fruit</h3>
+            <p>Bright, refreshing fruit-infused milks bursting with natural sweetness.</p>
+            <span class="category-card__count">3 Products</span>
+            <span class="category-card__arrow">→</span>
+          </a>
+          <a href="#shop?cat=Special" class="category-card category-card--special">
+            <div class="category-card__emoji">✨</div>
+            <h3>Special</h3>
+            <p>Elevated flavours — vanilla, chocolate and matcha for a little luxury.</p>
+            <span class="category-card__count">3 Products</span>
+            <span class="category-card__arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bestsellers-section">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Customer Favourites</span>
+          <h2 class="section-title">Our Bestsellers</h2>
+          <p class="section-subtitle">The flavours everyone keeps coming back for.</p>
+        </div>
+        <div class="bestsellers-grid" id="bestsellersGrid"></div>
+        <div class="text-center reveal" style="margin-top:2rem;">
+          <a href="#shop" class="btn btn-outline-pink">View All 11 Products →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why-section">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Why Choose Us</span>
+          <h2 class="section-title">Why Udderless?</h2>
+          <p class="section-subtitle">Here's what makes us different from everything else on the shelf.</p>
+        </div>
+        <div class="why-grid reveal">
+          <div class="why-card">
+            <div class="why-card__icon">🌱</div>
+            <h4>Completely Plant-Based</h4>
+            <p>Every single product in our range is 100% plant-based — no dairy, no compromise.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon">💚</div>
+            <h4>Planet-Friendlier Choice</h4>
+            <p>Choosing plant-based milk over dairy uses fewer natural resources. It's a small swap that adds up.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon">💸</div>
+            <h4>Genuinely Affordable</h4>
+            <p>Premium taste shouldn't cost a premium price. We keep it accessible so everyone can enjoy it.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon">🎉</div>
+            <h4>11 Exciting Flavours</h4>
+            <p>From smooth classics to tropical fruit blends and indulgent specials — there's one for every mood.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon">📦</div>
+            <h4>Build Your Own Pack</h4>
+            <p>Mix and match your favourites with our customisable packs — pick 3 (8% off) or 6 (15% off).</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon">🚚</div>
+            <h4>Convenient Shopping</h4>
+            <p>Order online, build your bundle, and get your Udderless favourites delivered to your doorstep.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story-preview-section">
+      <div class="container">
+        <div class="story-preview reveal">
+          <div class="story-preview__text">
+            <span class="section-label">Our Story</span>
+            <h2>Born from a Love of <span style="color:var(--pink-brand)">Good Food</span></h2>
+            <p>Udderless started with a simple idea: plant-based milk that actually tastes good, doesn't cost a fortune, and makes you feel great about what you're drinking. We set out to prove you don't need dairy to have a genuinely delicious milk experience.</p>
+            <p style="margin-top:0.75rem;">From cosy oat lattes to refreshing mango gulps on a hot day — we've crafted every flavour to feel like a little moment of joy.</p>
+            <a href="#about" class="btn btn-green" style="margin-top:1.5rem;">Read Our Story →</a>
+          </div>
+          <div class="story-preview__visual">
+            <div class="story-preview__card">
+              <div class="story-preview__big-emoji">🌿</div>
+              <p class="story-preview__quote">"Better Than the Udders."</p>
+              <div class="story-preview__pills">
+                <span>🌱 Plant-Based</span>
+                <span>💚 Dairy-Free</span>
+                <span>🎉 Flavourful</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-banner__inner reveal">
+          <div class="cta-banner__decorations">
+            <span class="cta-deco">🍌</span>
+            <span class="cta-deco">🍓</span>
+            <span class="cta-deco">🥥</span>
+            <span class="cta-deco">🍵</span>
+            <span class="cta-deco">🌿</span>
+          </div>
+          <h2>Your Favourite Flavour Is Waiting!</h2>
+          <p>Eleven plant-based milks, three delicious ranges, all made for you.</p>
+          <div class="cta-banner__actions">
+            <a href="#shop" class="btn btn-primary">Explore All Products →</a>
+            <a href="#build-pack" class="btn" style="background:rgba(255,255,255,0.15);color:var(--white);border:2px solid rgba(255,255,255,0.4);">Build Your Pack 🎁</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PAGE 2: SHOP ALL
+  ═══════════════════════════════════════════════════════════ -->
+  <section id="page-shop" class="page-view">
+    <div class="page-header">
+      <div class="container page-header__content">
+        <span class="section-label">🛍️ Our Collection</span>
+        <h1>Shop All Products</h1>
+        <p>Eleven plant-based milks, all in one place. Find your favourite.</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div class="shop-search">
+            <span class="shop-search__icon">🔍</span>
+            <input type="text" id="searchInput" class="form-control shop-search__input" placeholder="Search products...">
+          </div>
+          <div class="shop-filters">
+            <button class="filter-btn active" data-cat="All">All</button>
+            <button class="filter-btn" data-cat="Classic">🌾 Classic</button>
+            <button class="filter-btn" data-cat="Fruit">🍓 Fruit</button>
+            <button class="filter-btn" data-cat="Special">✨ Special</button>
+          </div>
+          <div class="shop-sort">
+            <select id="sortSelect" class="form-control">
+              <option value="default">Sort by: Default</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A–Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="shop-results-info" id="resultsInfo">Showing all 11 products</div>
+        <div class="shop-grid" id="shopGrid"></div>
+        <div class="empty-state" id="shopEmpty" style="display:none;">
+          <div class="empty-state__icon">🔍</div>
+          <h3 class="empty-state__title">No products found</h3>
+          <p class="empty-state__text">Try a different search term or category.</p>
+          <button class="btn btn-primary" onclick="resetFilters()">Reset Filters</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PAGE 3: PRODUCT DETAILS
+  ═══════════════════════════════════════════════════════════ -->
+  <section id="page-product" class="page-view">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="#home">Home</a> <span>›</span>
+        <a href="#shop">Shop</a> <span>›</span>
+        <span id="breadcrumbName">Product</span>
+      </div>
+    </div>
+    <div class="section product-detail-section">
+      <div class="container">
+        <div class="product-detail" id="productDetail"></div>
+      </div>
+    </div>
+    <div class="section related-section">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">You May Also Like</span>
+          <h2 class="section-title">Related Products</h2>
+        </div>
+        <div class="related-grid" id="relatedGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PAGE 4: SHOPPING CART
+  ═══════════════════════════════════════════════════════════ -->
+  <section id="page-cart" class="page-view">
+    <div class="page-header">
+      <div class="container page-header__content">
+        <span class="section-label">🛒 Review Your Picks</span>
+        <h1>Shopping Cart</h1>
+        <p>Review your selected products before checking out.</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="container">
+        <div class="cart-layout" id="cartLayout"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PAGE 5: CHECKOUT
+  ═══════════════════════════════════════════════════════════ -->
+  <section id="page-checkout" class="page-view">
+    <div class="page-header">
+      <div class="container page-header__content">
+        <span class="section-label">🏷️ Almost There!</span>
+        <h1>Checkout</h1>
+        <p class="demo-label">⚠️ This is a demo checkout. No real payment is collected.</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="container">
+        <div class="checkout-steps">
+          <div class="checkout-step active">
+            <span class="checkout-step__num">1</span>
+            <span>Delivery Details</span>
+          </div>
+          <div class="checkout-step__sep"></div>
+          <div class="checkout-step">
+            <span class="checkout-step__num">2</span>
+            <span>Order Review</span>
+          </div>
+          <div class="checkout-step__sep"></div>
+          <div class="checkout-step">
+            <span class="checkout-step__num">3</span>
+            <span>Confirmation</span>
+          </div>
+        </div>
+        <div id="checkoutContent"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PAGE 6: BUILD YOUR OWN PACK
+  ═══════════════════════════════════════════════════════════ -->
+  <section id="page-build-pack" class="page-view">
+    <div class="page-header">
+      <div class="container page-header__content">
+        <span class="section-label">🎁 Mix & Match</span>
+        <h1>Build Your Own Pack</h1>
+        <p>Choose your pack size, pick your favourites, and save up to 15%.</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="container">
+        <div class="pack-step">
+          <div class="pack-step__label">Step 1 — Choose Your Pack Size & Volume</div>
+          <div class="pack-size-options">
+            <button class="pack-size-btn active" data-size="3" onclick="selectPackSize(3, this)">
+              <span class="pack-size-btn__badge">8% OFF</span>
+              <span class="pack-size-btn__icon">📦</span>
+              <span class="pack-size-btn__title">Pack of 3</span>
+              <span class="pack-size-btn__sub">Pick any 3 flavours · Save 8%</span>
+            </button>
+            <button class="pack-size-btn" data-size="6" onclick="selectPackSize(6, this)">
+              <span class="pack-size-btn__badge pack-size-btn__badge--best">15% OFF</span>
+              <span class="pack-size-btn__icon">🎁</span>
+              <span class="pack-size-btn__title">Pack of 6</span>
+              <span class="pack-size-btn__sub">Pick any 6 flavours · Save 15%</span>
+            </button>
+          </div>
+          <div class="pack-volume-options">
+            <span class="pack-volume-label">Carton Volume:</span>
+            <button class="pack-tab active" data-vol="500ml" onclick="selectPackVolume('500ml', this)">500 ml Pack</button>
+            <button class="pack-tab" data-vol="1L" onclick="selectPackVolume('1L', this)">1 L Pack</button>
+          </div>
+        </div>
+
+        <div class="pack-step">
+          <div class="pack-step__label">Step 2 — Pick Your Flavours</div>
+          <div class="pack-progress-bar">
+            <div class="pack-progress-bar__inner" id="packProgressBar" style="width:0%"></div>
+          </div>
+          <div class="pack-progress-text" id="packProgressText">0 of 3 selected</div>
+          <div class="pack-filter-tabs" id="packFilterTabs">
+            <button class="pack-tab active" data-cat="All" onclick="setPackTab('All', this)">All</button>
+            <button class="pack-tab" data-cat="Classic" onclick="setPackTab('Classic', this)">🌾 Classic</button>
+            <button class="pack-tab" data-cat="Fruit" onclick="setPackTab('Fruit', this)">🍓 Fruit</button>
+            <button class="pack-tab" data-cat="Special" onclick="setPackTab('Special', this)">✨ Special</button>
+          </div>
+          <div class="pack-products-grid" id="packProductsGrid"></div>
+        </div>
+
+        <div class="pack-step">
+          <div class="pack-step__label">Step 3 — Review & Add to Cart</div>
+          <div class="pack-review" id="packReview"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PAGE 7: ABOUT US
+  ═══════════════════════════════════════════════════════════ -->
+  <section id="page-about" class="page-view">
+    <div class="page-header">
+      <div class="container page-header__content">
+        <span class="section-label">🌱 Who We Are</span>
+        <h1>About Udderless</h1>
+        <p>The brand that proves plant-based milk can be delicious, affordable, and genuinely fun.</p>
+      </div>
+    </div>
+
+    <div class="section" id="about-story">
+      <div class="container">
+        <div class="about-mission">
+          <div class="about-mission__visual">
+            <div class="about-emoji-card">
+              <span>🌿</span>
+              <p>"Better Than the Udders."</p>
+              <small>— The Udderless Promise</small>
+            </div>
+          </div>
+          <div class="about-mission__text">
+            <span class="section-label">Our Story</span>
+            <h2>Born in a Kitchen, Made for Everyone</h2>
+            <p>Udderless started with a simple, slightly rebellious question: why does plant-based milk have to be expensive, bland, or boring?</p>
+            <p style="margin-top:1rem;">We set out to build a brand that brought real flavour and genuine affordability together — not as a compromise, but as the entire point. Every product we make is crafted to taste genuinely good, fit into everyday moments, and not cost the earth (literally or financially).</p>
+            <p style="margin-top:1rem;">From a smooth morning oat latte to a playful after-school strawberry sip — Udderless is for the moments that matter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section about-values-section" id="about-values">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">What We Stand For</span>
+          <h2 class="section-title">Our Values</h2>
+          <p class="section-subtitle">The principles that guide every decision we make.</p>
+        </div>
+        <div class="about-values-grid">
+          <div class="about-value-card">
+            <div class="about-value-card__icon" style="background:#EBF5E0;">🌱</div>
+            <h4>Plant-First</h4>
+            <p>Everything we make is 100% plant-based. No dairy, no shortcuts, no compromise.</p>
+          </div>
+          <div class="about-value-card">
+            <div class="about-value-card__icon" style="background:#FFE4E8;">🎉</div>
+            <h4>Flavour-Led</h4>
+            <p>We obsess over taste. We want every Udderless sip to feel like a small, genuine pleasure.</p>
+          </div>
+          <div class="about-value-card">
+            <div class="about-value-card__icon" style="background:#FFF0D6;">💸</div>
+            <h4>Truly Affordable</h4>
+            <p>Plant-based shouldn't be a luxury. We price our products so everyone can enjoy them.</p>
+          </div>
+          <div class="about-value-card">
+            <div class="about-value-card__icon" style="background:#E8F5E9;">🤝</div>
+            <h4>Community First</h4>
+            <p>We build with our community — listening, learning, and always improving together.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">The People Behind It</span>
+          <h2 class="section-title">Meet the Team</h2>
+          <p class="section-subtitle">Small team, big passion for plant-based living.</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-card__avatar" style="background:#D4E8C2;">👨‍💼</div>
+            <h4>Priyanshu Sharma</h4>
+            <p class="team-card__role">Co-Founder & CEO</p>
+            <p class="team-card__bio">Turned a bold college vision into Udderless. Priyanshu leads overall strategy, operations, and our mission to make plant-based milk accessible to all.</p>
+          </div>
+          <div class="team-card">
+            <div class="team-card__avatar" style="background:#FFF3CD;">👨‍💻</div>
+            <h4>Arnav Chakrawarti</h4>
+            <p class="team-card__role">Co-Founder & CTO</p>
+            <p class="team-card__bio">Arnav architected the digital platform from the ground up and keeps the online experience as smooth and effortless as our milk.</p>
+          </div>
+          <div class="team-card">
+            <div class="team-card__avatar" style="background:#FFD6D6;">👨‍🍳</div>
+            <h4>Amit</h4>
+            <p class="team-card__role">Head of Flavour & R&D</p>
+            <p class="team-card__bio">The creative brain behind every flavour in our 11-milk range. Amit's obsession with taste means nothing ships until it's genuinely delicious.</p>
+          </div>
+          <div class="team-card">
+            <div class="team-card__avatar" style="background:#D4EAD0;">🎨</div>
+            <h4>Rudransh Bhatnagar</h4>
+            <p class="team-card__role">Brand & Design Lead</p>
+            <p class="team-card__bio">Rudransh shapes the playful, friendly visual identity that makes Udderless stand out—believing great design makes great food feel even better.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section about-numbers-section">
+      <div class="container">
+        <div class="about-numbers">
+          <div class="about-number">
+            <span class="about-number__val">11</span>
+            <span class="about-number__label">Flavours</span>
+          </div>
+          <div class="about-number">
+            <span class="about-number__val">3</span>
+            <span class="about-number__label">Ranges</span>
+          </div>
+          <div class="about-number">
+            <span class="about-number__val">₹55</span>
+            <span class="about-number__label">Starting Price</span>
+          </div>
+          <div class="about-number">
+            <span class="about-number__val">0</span>
+            <span class="about-number__label">Dairy Used</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="about-cta">
+          <h2>Ready to Try Udderless?</h2>
+          <p>Explore our full range of plant-based milks and find your everyday favourite.</p>
+          <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1.5rem;">
+            <a href="#shop" class="btn btn-primary">Shop All Products →</a>
+            <a href="#build-pack" class="btn btn-outline-pink">Build Your Pack 🎁</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PAGE 8: CONTACT US
+  ═══════════════════════════════════════════════════════════ -->
+  <section id="page-contact" class="page-view">
+    <div class="page-header">
+      <div class="container page-header__content">
+        <span class="section-label">💬 Say Hello</span>
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you! Drop us a message and we'll get back to you soon.</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h3 class="contact-info__title">Get in Touch</h3>
+            <p class="contact-info__sub">Have a question, feedback, or just want to chat about plant-based milk? We're all ears.</p>
+            <div class="contact-info__cards">
+              <div class="contact-info__card">
+                <span class="contact-info__card-icon">📧</span>
+                <div>
+                  <div class="contact-info__card-label">Email</div>
+                  <div class="contact-info__card-val">hello@udderless.in</div>
+                </div>
+              </div>
+              <div class="contact-info__card">
+                <span class="contact-info__card-icon">📞</span>
+                <div>
+                  <div class="contact-info__card-label">Phone</div>
+                  <div class="contact-info__card-val">+91 86195 01269</div>
+                </div>
+              </div>
+              <div class="contact-info__card">
+                <span class="contact-info__card-icon">📍</span>
+                <div>
+                  <div class="contact-info__card-label">Location</div>
+                  <div class="contact-info__card-val">Jaipur, Rajasthan, India</div>
+                </div>
+              </div>
+              <div class="contact-info__card">
+                <span class="contact-info__card-icon">🕐</span>
+                <div>
+                  <div class="contact-info__card-label">Hours</div>
+                  <div class="contact-info__card-val">Mon–Sat, 9am – 6pm IST</div>
+                </div>
+              </div>
+            </div>
+            <div class="contact-social">
+              <div class="contact-social__label">Follow us</div>
+              <div class="contact-social__links">
+                <a href="#contact" class="contact-social__link" title="Instagram">📸 Instagram</a>
+                <a href="#contact" class="contact-social__link" title="Twitter">🐦 Twitter</a>
+                <a href="#contact" class="contact-social__link" title="Facebook">👍 Facebook</a>
+              </div>
+            </div>
+            <div class="contact-faq">
+              <h4>Quick FAQs</h4>
+              <div class="faq-item">
+                <div class="faq-question">Are all products dairy-free?</div>
+                <div class="faq-answer">Yes! Every single Udderless product is 100% plant-based and dairy-free.</div>
+              </div>
+              <div class="faq-item">
+                <div class="faq-question">Do you offer free delivery?</div>
+                <div class="faq-answer">Yes — orders above ₹499 get free delivery. Below that, it's just ₹49.</div>
+              </div>
+              <div class="faq-item">
+                <div class="faq-question">Can I return a product?</div>
+                <div class="faq-answer">If you're not happy, reach out to us and we'll make it right.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <div class="contact-form-card" id="contactFormArea"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">Udderless 🌱</div>
+          <p class="footer__brand-tag">Better Than the Udders.<br>Plant-based milk made for real, everyday moments — affordable, flavourful, and planet-friendlier.</p>
+          <div class="footer__social">
+            <a href="#contact" aria-label="Instagram" title="Instagram">📸</a>
+            <a href="#contact" aria-label="Twitter" title="Twitter">🐦</a>
+            <a href="#contact" aria-label="Facebook" title="Facebook">👍</a>
+            <a href="#contact" aria-label="YouTube" title="YouTube">▶️</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Shop</div>
+          <ul class="footer__links">
+            <li><a href="#shop">All Products</a></li>
+            <li><a href="#shop?cat=Classic">Classic Range</a></li>
+            <li><a href="#shop?cat=Fruit">Fruit Range</a></li>
+            <li><a href="#shop?cat=Special">Special Range</a></li>
+            <li><a href="#build-pack">Build Your Pack</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Company</div>
+          <ul class="footer__links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#about">Our Values</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Get in Touch</div>
+          <div class="footer__contact-item">📍 <span>Jaipur, Rajasthan, India</span></div>
+          <div class="footer__contact-item">📧 <span>hello@udderless.in</span></div>
+          <div class="footer__contact-item">📞 <span>+91 86195 01269</span></div>
+          <div class="footer__contact-item">🕐 <span>Mon–Sat, 9am–6pm IST</span></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Udderless. All rights reserved. College Project Demo.</p>
+        <p class="footer__copy">Made with 💚 for plant-based living.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
